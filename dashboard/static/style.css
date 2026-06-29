@@ -1,0 +1,288 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+    background: #0a0e17;
+    color: #e0e0e0;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+    border-bottom: 2px solid #1a2332;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 28px;
+    background: linear-gradient(135deg, #f7971e, #ffd200);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.header-actions {
+    display: flex;
+    gap: 12px;
+}
+
+.btn {
+    padding: 10px 24px;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-primary {
+    background: #1a2332;
+    color: #e0e0e0;
+}
+
+.btn-primary:hover {
+    background: #2a3a52;
+    transform: translateY(-2px);
+}
+
+.btn-success {
+    background: linear-gradient(135deg, #00b894, #00cec9);
+    color: white;
+}
+
+.btn-success:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 20px rgba(0, 206, 201, 0.3);
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.stat-card {
+    background: #111927;
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid #1a2332;
+}
+
+.stat-label {
+    font-size: 12px;
+    text-transform: uppercase;
+    color: #7a8ba8;
+    letter-spacing: 1px;
+}
+
+.stat-value {
+    font-size: 28px;
+    font-weight: bold;
+    margin-top: 8px;
+    color: #fff;
+}
+
+.info-bar {
+    background: #111927;
+    padding: 12px 20px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    border: 1px solid #1a2332;
+    font-size: 14px;
+    color: #7a8ba8;
+}
+
+.status-idle { color: #00b894; }
+.status-scanning { color: #fdcb6e; animation: pulse 1s infinite; }
+.status-error { color: #e17055; }
+
+@keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.5; }
+}
+
+#opportunitiesContainer h2 {
+    font-size: 22px;
+    margin-bottom: 20px;
+    color: #fff;
+}
+
+.opportunity-card {
+    background: #111927;
+    border-radius: 12px;
+    border: 1px solid #1a2332;
+    margin-bottom: 16px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.opportunity-card:hover {
+    border-color: #2a3a52;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+}
+
+.opportunity-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 20px;
+    background: #0d1520;
+    border-bottom: 1px solid #1a2332;
+}
+
+.opportunity-number {
+    font-weight: bold;
+    color: #7a8ba8;
+    font-size: 14px;
+}
+
+.fixture {
+    font-weight: 600;
+    font-size: 16px;
+    color: #fff;
+    flex: 1;
+    margin-left: 16px;
+}
+
+.profit-badge {
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.profit-high { background: #00b894; color: white; }
+.profit-medium { background: #fdcb6e; color: #2d3436; }
+.profit-low { background: #e17055; color: white; }
+
+.opportunity-details {
+    padding: 20px;
+}
+
+.odds-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.odd-item {
+    background: #0d1520;
+    padding: 12px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.odd-item .bookmaker {
+    display: block;
+    font-size: 12px;
+    color: #7a8ba8;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.odd-item .outcome {
+    display: block;
+    font-size: 14px;
+    color: #a0b0c8;
+    margin: 4px 0;
+}
+
+.odd-item .odds {
+    display: block;
+    font-size: 20px;
+    font-weight: bold;
+    color: #fff;
+}
+
+.stake-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.stake-item {
+    background: #0d1520;
+    padding: 10px;
+    border-radius: 8px;display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+}
+
+.stake-item .stake-amount {
+    font-weight: bold;
+    color: #fdcb6e;
+}
+
+.return-info {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 16px;
+    border-top: 1px solid #1a2332;
+    font-size: 14px;
+    color: #7a8ba8;
+}
+
+.return-info strong {
+    color: #fff;
+}
+
+.return-info .profit-amount {
+    color: #00b894;
+}
+
+.loading, .no-opportunities {
+    text-align: center;
+    padding: 40px;
+    color: #7a8ba8;
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 16px;
+    }
+    
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .odds-grid, .stake-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .opportunity-header {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+    
+    .fixture {
+        margin-left: 0;
+        width: 100%;
+        order: 1;
+    }
+    
+    .profit-badge {
+        order: 2;
+    }
+}
